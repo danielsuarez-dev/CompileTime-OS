@@ -61,3 +61,7 @@ El diseño visual utiliza códigos de colores hexadecimales específicos para un
 3. Instala las librerías `MCUFRIEND_kbv`, `Adafruit_GFX` y `TouchScreen` desde el **Gestor de Librerías** (`Programa → Incluir Librería → Administrar Bibliotecas...`).
 4. Conecta la placa, selecciona **Arduino Uno** en `Herramientas → Placa` y elige el **puerto COM** correspondiente.
 5. Haz clic en **Subir** para cargar el programa en la placa.
+
+---
+
+**Topics:** `arduino` · `arduino-uno` · `cpp` · `embedded-systems` · `tft-lcd` · `educational`
